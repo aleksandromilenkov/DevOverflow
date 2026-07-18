@@ -1,0 +1,43 @@
+## .NET build output
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+## .NET / Aspire user secrets
+secrets.json
+appsettings.*.json.user
+*.user
+
+## Aspire
+.azure/
+.aspire/
+artifacts/
+
+## Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+coverage.cobertura.xml
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+## VS Code
+.vscode/
+
+## Junie
+.junie/
+
+## OS / editor
+.DS_Store
+Thumbs.db
+*~
+
+## NuGet
+*.nupkg
+.nuget/
+project.lock.json
