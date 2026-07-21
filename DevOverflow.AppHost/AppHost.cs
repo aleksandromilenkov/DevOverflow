@@ -1,4 +1,12 @@
+#pragma warning disable ASPIRECERTIFICATES001
 var builder = DistributedApplication.CreateBuilder(args);
-var keycloack = builder.AddKeycloak("keycloack", 6001)
-    .WithDataVolume("keycloack-data");
+var keycloak = builder.AddKeycloak("keycloak", 6001)
+    .WithLifetime(ContainerLifetime.Persistent)
+    .WithoutHttpsCertificate()
+    .WithDataVolume("keycloak-data");
+
+var questionService = builder.AddProject<Projects.QuestionService>("question-svc")
+    .WithReference(keycloak)
+    .WaitFor(keycloak);
+
 builder.Build().Run();
