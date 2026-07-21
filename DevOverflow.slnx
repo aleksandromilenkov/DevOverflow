@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/services/">
+    <Project Path="QuestionService/QuestionService.csproj" />
+  </Folder>
   <Project Path="DevOverflow.AppHost/DevOverflow.AppHost.csproj" />
   <Project Path="DevOverflow.ServiceDefaults/DevOverflow.ServiceDefaults.csproj" />
 </Solution>
